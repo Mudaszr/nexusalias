@@ -212,3 +212,100 @@
   .metals #contact .metal-contact-actions{gap:8px}
   .metals #contact .metal-contact-actions a{font-size:14px}
 }
+
+
+/* Alias Metals contact reference - standalone, uniquely scoped */
+.metals .alias-contact-v3 {
+  display:block;
+  padding:55px 5vw 70px;
+  background:#0c0b0a;
+}
+.metals .alias-contact-v3 .alias-contact-panel {
+  width:100%;
+  max-width:768px;
+  margin:0 auto;
+  padding:24px 20px 38px;
+  background:#141312;
+  border:1px solid #211d19;
+  border-radius:13px;
+}
+.metals .alias-contact-v3 .alias-contact-kicker {
+  margin:0 0 18px;
+  color:#c48b63;
+  font-size:13px;
+  font-weight:400;
+  letter-spacing:0;
+}
+.metals .alias-contact-v3 h2 {
+  margin:0 0 14px;
+  color:#f3eee7;
+  font-size:26px;
+  line-height:1.2;
+  letter-spacing:-.5px;
+}
+.metals .alias-contact-v3 .alias-contact-lead {
+  margin:0 0 22px;
+  color:#bcb4ac;
+  font-size:15px;
+  line-height:1.6;
+}
+.metals .alias-contact-v3 .alias-contact-info {
+  display:grid;
+  gap:16px;
+  padding:20px 0;
+  border-block:1px solid #393129;
+}
+.metals .alias-contact-v3 .alias-contact-info>div {
+  display:grid;
+  gap:13px;
+  color:#eeeae5;
+  font-size:15px;
+}
+.metals .alias-contact-v3 .alias-contact-info>div>span:first-child {
+  color:#c48b63;
+  font-size:13px;
+  font-weight:400;
+}
+.metals .alias-contact-v3 .alias-contact-info a,
+.metals .alias-contact-v3 .alias-contact-info strong {
+  color:#eeeae5;
+  font-weight:700;
+}
+.metals .alias-contact-v3 .alias-contact-info a:hover {color:#c48b63}
+.metals .alias-contact-v3 .alias-contact-buttons {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin-top:20px;
+}
+.metals .alias-contact-v3 .alias-contact-buttons a {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:52px;
+  padding:10px;
+  border-radius:6px;
+  font-size:15px;
+  font-weight:400;
+  text-align:center;
+}
+.metals .alias-contact-v3 .alias-contact-buttons .alias-contact-wa {
+  grid-column:1/-1;
+  background:#25d366;
+  border:1px solid #25d366;
+  color:#102819;
+}
+.metals .alias-contact-v3 .alias-contact-buttons .alias-contact-wa:hover {background:#4cdd80}
+.metals .alias-contact-v3 .alias-contact-buttons .alias-contact-secondary {
+  border:1px solid #ad754b;
+  background:transparent;
+  color:#c48b63;
+}
+.metals .alias-contact-v3 .alias-contact-buttons .alias-contact-secondary:hover {background:#302219}
+.metals .alias-contact-v3 a:focus-visible {outline:2px solid white;outline-offset:3px}
+@media(max-width:480px) {
+  .metals .alias-contact-v3 {padding:45px 16px 65px}
+  .metals .alias-contact-v3 .alias-contact-panel {padding:22px 18px 30px}
+  .metals .alias-contact-v3 .alias-contact-buttons {gap:8px}
+  .metals .alias-contact-v3 .alias-contact-buttons a {font-size:14px}
+}
