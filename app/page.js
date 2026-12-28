@@ -38,7 +38,77 @@ export default function Home() {
     <section className="metal-section closure"><div><p className="metal-eyebrow">02 / COMPANY SHUTDOWN & RELOCATION</p><h2>Closing your business?<br/><em>Turn unwanted assets into value.</em></h2><p>From a warehouse full of surplus stock to an entire facility that needs clearing, we can assess your requirements and make an offer.</p><a className="metal-button" href="#contact">Request a clearance assessment ↗</a></div><div className="closure-list">{['Company closures','Factory shutdowns','Warehouse liquidation','Office relocation','Lease-end clearance','Industrial surplus disposal'].map(x=><div key={x}>↗ {x}</div>)}</div></section>
     <section className="metal-section" id="materials"><p className="metal-eyebrow">03 / WHAT WE BUY</p><h2>Materials & <em>assets.</em></h2><div className="materials-grid">{materials.map((x,i)=><div key={x}><span>0{i+1}</span><h3>{x}</h3></div>)}</div><p className="metal-note">Purchases are subject to inspection, ownership verification and applicable handling requirements. Contact us for other bulk lots.</p></section>
     <section className="metal-section process" id="process"><p className="metal-eyebrow">04 / SIMPLE BY DESIGN</p><h2>From shutdown to<br/><em>clean slate.</em></h2><ol>{steps.map((s,i)=><li key={s}><span>0{i+1}</span>{s}</li>)}</ol></section>
-    <section className="metal-section contact" id="contact"><div><p className="metal-eyebrow">05 / START A CONVERSATION</p><h2>Let's clear<br/><em>the way.</em></h2><p>Tell us what you have, where it's located and when you need the space cleared. Include photographs and approximate quantities in your message if available.</p><address className="metal-contact-details"><span><b>EMAIL</b><a href={`mailto:${contactEmail}`}>{contactEmail}</a></span><span><b>PHONE / WHATSAPP</b><a href={phoneHref}>{contactPhone}</a></span><span><b>CONTACT PERSON</b>{contactPerson}</span><span><b>LOCATION</b>Bangalore (Bengaluru), Karnataka, India</span><span><b>WORKING HOURS</b>24 hours</span><span><b>WEBSITE</b><a href={website}>{website}</a></span></address></div><div><h3>Request a quote or site visit</h3><p>Email us your company name, site location, materials, approximate quantities and preferred clearance date. You can attach photos in your email.</p><div className="metal-contact-actions"><a className="metal-button" href={whatsappHref} target="_blank" rel="noopener noreferrer">WhatsApp for a quote ↗</a><a className="metal-outline" href={phoneHref}>Call {contactPhone}</a><a className="metal-outline" href={`mailto:${contactEmail}?subject=${encodeURIComponent('Alias Metals – Bulk clearance enquiry')}&body=${encodeURIComponent('Company name: \nContact person: \nPhone: \nSite location: \nMaterials / assets: \nApproximate quantity: \nPreferred clearance date: \nAdditional details: ')}`}>Email us for a quote ↗</a></div></div></section>
+      <section className="metal-section contact metal-contact-reference" id="contact">
+      <div className="metal-contact-card">
+
+        <p className="metal-eyebrow">
+          05 / START A CONVERSATION
+        </p>
+
+        <h2>Let's clear the way.</h2>
+
+        <p className="metal-contact-intro">
+          Tell us what you have, where it's located and when you need the space cleared.
+        </p>
+
+        <div className="metal-contact-details">
+
+          <span>
+            <b>CONTACT PERSON</b>
+            <strong>{contactPerson}</strong>
+          </span>
+
+          <span>
+            <b>PHONE / WHATSAPP</b>
+            <strong>{contactPhone}</strong>
+          </span>
+
+          <span>
+            <b>EMAIL</b>
+            <strong>{contactEmail}</strong>
+          </span>
+
+          <span>
+            <b>LOCATION</b>
+            Bangalore, Karnataka, India
+          </span>
+
+          <span>
+            <b>WORKING HOURS</b>
+            24 Hours
+          </span>
+
+        </div>
+
+        <div className="metal-contact-actions">
+
+          <a
+            className="metal-contact-whatsapp"
+            href={whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp for a quote ↗
+          </a>
+
+          <a
+            className="metal-outline"
+            href={phoneHref}
+          >
+            Call Now
+          </a>
+
+          <a
+            className="metal-outline"
+            href={`mailto:${contactEmail}`}
+          >
+            Email Us
+          </a>
+
+        </div>
+
+      </div>
+    </section>
     <footer className="metal-footer"><a className="metal-logo" href="#top">ALIAS<span>.</span> METALS</a><span>Industrial recycling · Bengaluru, India</span><div className="metal-footer-contact"><a href={phoneHref}>{contactPhone}</a><a href={`mailto:${contactEmail}`}>{contactEmail}</a><a href={website}>{website}</a><span>24 hours</span></div><a href="#top">Back to top ↑</a></footer>
     <a className="metal-whatsapp-float" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Contact Alias Metals on WhatsApp"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.2-.6-1.4-.7-.2-.1-.3-.1-.5.1l-.6.7c-.1.2-.3.2-.5.1-1.3-.6-2.3-1.5-3-2.7-.1-.2 0-.3.1-.4l.4-.5c.1-.1.1-.3 0-.4l-.6-1.5c-.1-.4-.3-.4-.5-.4h-.4c-.2 0-.4.1-.6.3-.6.6-.8 1.3-.6 2 .3 1.1 1 2.2 1.8 3.1 1.1 1.3 2.6 2.2 4.2 2.6.6.1 1.3 0 1.8-.3.4-.2.7-.6.8-1.1.1-.3.1-.6 0-.8-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
   </main>;
